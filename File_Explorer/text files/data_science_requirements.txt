@@ -1,0 +1,94 @@
+DATA SCIENCE REQUIREMENTS GUIDE
+
+1. HARDWARE REQUIREMENTS
+
+-   Minimum 8GB RAM (16GB recommended)
+-   SSD storage (at least 256GB; 512GB recommended)
+-   Modern multi-core CPU (Intel i5/Ryzen 5 or better)
+-   Stable internet connection
+
+2. OPERATING SYSTEM
+
+-   Windows 10/11
+-   macOS
+-   Linux (Ubuntu recommended)
+
+3. PROGRAMMING LANGUAGES
+
+-   Python (Primary language for Data Science)
+-   SQL (Database querying)
+-   R (Optional, for statistics)
+-   Bash (Optional, for Linux users)
+
+4. PYTHON LIBRARIES
+
+Core Libraries: - NumPy - Pandas - Matplotlib - Seaborn - SciPy
+
+Machine Learning: - Scikit-learn - XGBoost - LightGBM
+
+Deep Learning: - TensorFlow - Keras - PyTorch
+
+Data Handling: - OpenPyXL - BeautifulSoup - Requests
+
+5. DEVELOPMENT TOOLS
+
+-   Anaconda or Miniconda
+-   Jupyter Notebook / JupyterLab
+-   VS Code or PyCharm
+-   Git & GitHub
+
+6. DATABASES
+
+-   MySQL
+-   PostgreSQL
+-   SQLite
+-   MongoDB (NoSQL)
+
+7. DATA VISUALIZATION TOOLS
+
+-   Matplotlib
+-   Seaborn
+-   Plotly
+-   Power BI
+-   Tableau
+
+8. MATHEMATICS & STATISTICS KNOWLEDGE
+
+-   Linear Algebra
+-   Probability
+-   Statistics
+-   Calculus (Basic understanding)
+-   Hypothesis Testing
+
+9. MACHINE LEARNING CONCEPTS
+
+-   Supervised Learning
+-   Unsupervised Learning
+-   Model Evaluation
+-   Feature Engineering
+-   Cross Validation
+
+10. BIG DATA & CLOUD (ADVANCED)
+
+-   Apache Spark
+-   Hadoop
+-   AWS / Azure / Google Cloud
+-   Docker (Optional)
+-   Airflow (Optional)
+
+11. SOFT SKILLS
+
+-   Problem-solving skills
+-   Communication skills
+-   Critical thinking
+-   Data storytelling
+
+12. OPTIONAL BUT IMPORTANT
+
+-   Kaggle participation
+-   Portfolio projects
+-   GitHub profile
+-   LinkedIn profile
+-   Resume tailored for Data roles
+
+END OF FILE
